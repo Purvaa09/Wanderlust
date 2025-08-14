@@ -117,6 +117,11 @@ app.use("/listings" , listingsRouter);
 app.use("/listings/:id/reviews", reviewRouter);
 app.use("/",userRouter);
 
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
+
+
 app.use('/search', searchRoutes);
 
 
